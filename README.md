@@ -29,3 +29,13 @@ An interactive and responsive Image Gallery developed as part of the **CodeAlpha
 **Avaneesh Yadav**
 
 Frontend Development Internship – CodeAlpha
+## Project Screenshots
+
+### Homepage
+![Homepage](homepage.png)
+
+### Image Gallery
+![Gallery](gallery.png)
+
+### Image Preview
+![Lightbox](lightbox.png)
